@@ -1,0 +1,20 @@
+{
+  "name": "pydantic_string_url",
+  "package": "pydantic-string-url",
+  "version": "1.0.0",
+  "title": "مكتبة pydantic_string_url — مكتبة pydantic_string_url للغة APL للغة APL",
+  "description": "مكتبة pydantic_string_url للغة APL. كلمات عربية للغة APL تلف حزمة pydantic_string_url.",
+  "entry": "pydantic_string_url_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pydantic-string-url"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pydantic_string_url"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pydantic_string_url"
+}
